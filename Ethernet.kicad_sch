@@ -1,0 +1,228 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "00f8b7c9-3b3d-4f89-9bd6-bd2ba3001fb7")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "R1"
+		(shape bidirectional)
+		(at 22.86 52.07 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0b730906-e301-4d19-b72e-4851b0c8bd7a")
+	)
+	(hierarchical_label "ETH_SCLK"
+		(shape input)
+		(at 276.86 27.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0fa9b9dc-ef0b-4698-ab83-e99f3af07e77")
+	)
+	(hierarchical_label "R7"
+		(shape bidirectional)
+		(at 22.86 29.21 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1336c148-940c-4ac9-9fec-bdf12a889eb9")
+	)
+	(hierarchical_label "ETH_CS"
+		(shape input)
+		(at 276.86 30.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1974c126-5bb2-4d47-9b72-1b34ec91c3bc")
+	)
+	(hierarchical_label "ETH_MISO"
+		(shape output)
+		(at 276.86 25.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "25615359-16c6-496f-b230-74de64beb2f3")
+	)
+	(hierarchical_label "R6"
+		(shape bidirectional)
+		(at 22.86 34.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "32621894-41de-4f09-8022-8acfeb0bf2aa")
+	)
+	(hierarchical_label "V_POE-"
+		(shape output)
+		(at 276.86 19.05 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3344d99e-0629-463d-b65c-a289cd3218eb")
+	)
+	(hierarchical_label "R5"
+		(shape bidirectional)
+		(at 22.86 36.83 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3429979c-6f04-4cc6-81e9-040b2b210c9e")
+	)
+	(hierarchical_label "R8"
+		(shape bidirectional)
+		(at 22.86 26.67 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "37a912c6-9714-4fa6-92f2-7467a08606e9")
+	)
+	(hierarchical_label "ETH_INIT"
+		(shape input)
+		(at 276.86 33.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "72cc17ee-95d3-4098-81d9-58bc7c05be0f")
+	)
+	(hierarchical_label "R4"
+		(shape bidirectional)
+		(at 22.86 41.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7440fbcb-21ad-4f8b-85ac-d9c05a172737")
+	)
+	(hierarchical_label "V_POE+"
+		(shape output)
+		(at 276.86 16.51 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "76290155-2baa-4882-b78a-af7087db9d53")
+	)
+	(hierarchical_label "R2"
+		(shape bidirectional)
+		(at 22.86 49.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "814d5e40-845c-4e91-8aea-27abaec0f0c4")
+	)
+	(hierarchical_label "R9"
+		(shape bidirectional)
+		(at 22.86 21.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8e6d3c3d-023e-46a1-a386-12a33c97d299")
+	)
+	(hierarchical_label "ETH_MOSI"
+		(shape input)
+		(at 276.86 22.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b5546c4e-b387-42e5-94b2-af8c3a3e424e")
+	)
+	(hierarchical_label "LED2_A"
+		(shape output)
+		(at 19.05 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b65d6ff7-efb5-4b67-9da0-becc01c4557c")
+	)
+	(hierarchical_label "LED2_K"
+		(shape output)
+		(at 19.05 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ba6de6be-3fbe-4e90-bbad-91ee21dd5608")
+	)
+	(hierarchical_label "LED1_A"
+		(shape output)
+		(at 19.05 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e50c08da-dab4-4948-90f3-3291326fed04")
+	)
+	(hierarchical_label "R3"
+		(shape bidirectional)
+		(at 22.86 44.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fc293c06-2304-4ced-9dba-19b6706781d9")
+	)
+	(hierarchical_label "LED1_K"
+		(shape output)
+		(at 19.05 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fdcd098c-fc6b-440f-835d-8af5ed1a2f02")
+	)
+)

@@ -1,0 +1,338 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b697d170-8ebb-4bc9-864d-71a2103a654a")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "ALERT_4"
+		(shape output)
+		(at 33.02 44.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0ac06d2e-92ac-4b86-ad76-13bace5ef4cd")
+	)
+	(hierarchical_label "ZONE_6"
+		(shape input)
+		(at 266.7 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0b6a5f24-b3b6-44e8-8778-c8504718a81b")
+	)
+	(hierarchical_label "ZONE_2"
+		(shape input)
+		(at 266.7 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "10f47684-24e5-4237-a8b2-c2386991ae40")
+	)
+	(hierarchical_label "ZONE_1"
+		(shape input)
+		(at 266.7 25.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "200594b1-3529-4b44-874b-369a8a8d57cf")
+	)
+	(hierarchical_label "ZONE_7"
+		(shape input)
+		(at 266.7 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "22baf91c-befa-4c3c-bac7-82bfa955d31b")
+	)
+	(hierarchical_label "ZONE_16"
+		(shape input)
+		(at 266.7 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2dd379fb-4145-4ba1-a326-b9280273993c")
+	)
+	(hierarchical_label "DIGITAL_IN_1"
+		(shape input)
+		(at 266.7 152.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "33076af7-093f-4944-89d7-195a786c0778")
+	)
+	(hierarchical_label "ZONE_15"
+		(shape input)
+		(at 266.7 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "39c2690c-4329-4bcf-806d-fa49b2a738a6")
+	)
+	(hierarchical_label "I2C_SDA"
+		(shape bidirectional)
+		(at 33.02 26.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4a367545-d5c9-407f-87b6-3a1969856d56")
+	)
+	(hierarchical_label "ALERT_2"
+		(shape output)
+		(at 33.02 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "566533da-b884-419d-90c7-a22bca149a48")
+	)
+	(hierarchical_label "ZONE_11"
+		(shape input)
+		(at 266.7 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "605185fd-b6e3-470f-a15e-d7dfd0eaf0b5")
+	)
+	(hierarchical_label "DIGITAL_4"
+		(shape output)
+		(at 33.02 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6bea461f-6348-4fe3-a499-b1dee5a43f22")
+	)
+	(hierarchical_label "ZONE_8"
+		(shape input)
+		(at 266.7 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6c222db8-fdfd-4ef8-8331-2bb24d6b14cb")
+	)
+	(hierarchical_label "ZONE_4"
+		(shape input)
+		(at 266.7 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7f8638ba-1f37-4f8c-b8e1-3475bf85d974")
+	)
+	(hierarchical_label "ALERT_1"
+		(shape output)
+		(at 33.02 34.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "83340530-4a52-4cff-b608-177a759748dc")
+	)
+	(hierarchical_label "DIGITAL_IN_3"
+		(shape input)
+		(at 266.7 157.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8513aa57-31e1-49ef-aa72-374a4afb5ff6")
+	)
+	(hierarchical_label "ALERT_3"
+		(shape output)
+		(at 33.02 41.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8d151008-6e6d-493a-b303-1d3e49b33000")
+	)
+	(hierarchical_label "DIGITAL_IN_4"
+		(shape input)
+		(at 266.7 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "91b21d47-080c-4187-afba-459aad32dcd0")
+	)
+	(hierarchical_label "ZONE_5"
+		(shape input)
+		(at 266.7 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "95523c5c-1577-4f53-a1ed-469f017380bd")
+	)
+	(hierarchical_label "ZONE_13"
+		(shape input)
+		(at 266.7 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9869d7be-20fd-4eda-902c-9079653a1bcb")
+	)
+	(hierarchical_label "DIGITAL_1"
+		(shape output)
+		(at 33.02 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9aae2621-1e23-4731-b3bf-6b6d8e089b7c")
+	)
+	(hierarchical_label "DIGITAL_2"
+		(shape output)
+		(at 33.02 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9d26205b-61fb-4370-b183-eee069817420")
+	)
+	(hierarchical_label "ZONE_12"
+		(shape input)
+		(at 266.7 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b03d4d75-d7a9-4cc5-94f3-d9ad7e796670")
+	)
+	(hierarchical_label "ZONE_10"
+		(shape input)
+		(at 266.7 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c41e91af-7cfd-4bfc-a73b-724e7187d6e5")
+	)
+	(hierarchical_label "ZONE_3"
+		(shape input)
+		(at 266.7 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c7413d32-0259-4180-a706-169b14403bf4")
+	)
+	(hierarchical_label "ZONE_14"
+		(shape input)
+		(at 266.7 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c94a4747-4fa3-4f0b-a850-de91355135c5")
+	)
+	(hierarchical_label "DIGITAL_IN_2"
+		(shape input)
+		(at 266.7 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dbc2f2bd-9ce6-4887-985b-62c09f66de62")
+	)
+	(hierarchical_label "I2C_SCL"
+		(shape bidirectional)
+		(at 33.02 29.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "df46458f-d701-48c6-9eb2-57d13a209e86")
+	)
+	(hierarchical_label "DIGITAL_3"
+		(shape output)
+		(at 33.02 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dfaae193-1836-4c74-af1c-16614c0293c3")
+	)
+	(hierarchical_label "ZONE_9"
+		(shape input)
+		(at 266.7 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f250f153-1136-4d1f-8002-3eda9c14391b")
+	)
+)

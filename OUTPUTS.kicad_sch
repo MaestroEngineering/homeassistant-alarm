@@ -1,0 +1,162 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "f9637e67-8a4b-49a9-ad66-43d88e4aa9ba")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "OUT7"
+		(shape output)
+		(at 266.7 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0e479de7-7062-4762-91a3-6e07420bce0e")
+	)
+	(hierarchical_label "OUT6"
+		(shape output)
+		(at 266.7 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "210006cc-6191-4bf1-80d0-9bc80edad9e9")
+	)
+	(hierarchical_label "OUT8_LED"
+		(shape output)
+		(at 266.7 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2b41ebd8-239a-4eea-b133-e6a0f4c94364")
+	)
+	(hierarchical_label "OUT2"
+		(shape output)
+		(at 266.7 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "33d5cb6a-85da-48c2-a36f-5a463a393225")
+	)
+	(hierarchical_label "OUT5"
+		(shape output)
+		(at 266.7 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4f1ecc72-94c6-406f-af25-9e665823645e")
+	)
+	(hierarchical_label "OUT1"
+		(shape output)
+		(at 266.7 25.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "53ed8368-a664-4366-9771-80eeb18b0a3f")
+	)
+	(hierarchical_label "SIREN_GPIO"
+		(shape input)
+		(at 22.86 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "816fa646-524f-4231-b177-30f679ab38e8")
+	)
+	(hierarchical_label "OUT3"
+		(shape output)
+		(at 266.7 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c0c0746e-db37-4d40-a1b1-80ba4e22ffa5")
+	)
+	(hierarchical_label "I2C_SCL"
+		(shape bidirectional)
+		(at 22.86 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ca7fe164-c025-48cc-8c81-a313c17b200e")
+	)
+	(hierarchical_label "I2C_SDA"
+		(shape bidirectional)
+		(at 22.86 25.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dc3b8dd3-fddb-4fa5-9496-0582554ab99d")
+	)
+	(hierarchical_label "OUT9_SIREN"
+		(shape output)
+		(at 266.7 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ddef1301-2fe8-453d-921b-20381788ef72")
+	)
+	(hierarchical_label "MCP_INT_1"
+		(shape output)
+		(at 22.86 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e5d7490e-1170-42e6-ada4-7026d4b1d748")
+	)
+	(hierarchical_label "MCP_INT_2"
+		(shape output)
+		(at 22.86 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e76a2f27-aba7-44a7-81b5-ec3f79a2c747")
+	)
+	(hierarchical_label "OUT4"
+		(shape output)
+		(at 266.7 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f2756d2d-cf09-4689-b2f5-1a857952bb58")
+	)
+)

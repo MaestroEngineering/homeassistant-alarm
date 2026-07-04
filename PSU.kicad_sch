@@ -1,0 +1,85 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "90b29b9f-0e97-4f98-b064-cd3a890aa972")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "V_BAT+"
+		(shape bidirectional)
+		(at 26.67 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4f90abcc-c0e3-47b9-9a58-1ffdcc4a500c")
+	)
+	(hierarchical_label "V_BAT-"
+		(shape bidirectional)
+		(at 26.67 41.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5c8d8871-3146-4fdb-a115-1db229c0b403")
+	)
+	(hierarchical_label "+3V3"
+		(shape output)
+		(at 26.67 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5e17d60b-1d9c-4249-8aae-1580b681ed62")
+	)
+	(hierarchical_label "+12V"
+		(shape output)
+		(at 26.67 46.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "95604182-8abd-4738-898a-8340c53cf7c1")
+	)
+	(hierarchical_label "V_POE-"
+		(shape input)
+		(at 26.67 34.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aa1d416e-8e12-4e0f-be7e-261c3a44d8ed")
+	)
+	(hierarchical_label "+5V"
+		(shape output)
+		(at 26.67 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ae5720ab-4506-403b-b884-7a8192c2c139")
+	)
+	(hierarchical_label "V_POE+"
+		(shape input)
+		(at 26.67 31.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c09bb0ab-de17-430d-8e84-2196ebd30aee")
+	)
+)
