@@ -303,7 +303,7 @@
 		(uuid "dbc2f2bd-9ce6-4887-985b-62c09f66de62")
 	)
 	(hierarchical_label "I2C_SCL"
-		(shape bidirectional)
+		(shape input)
 		(at 33.02 29.21 0)
 		(effects
 			(font

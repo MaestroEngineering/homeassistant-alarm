@@ -94,7 +94,7 @@
 		(uuid "c0c0746e-db37-4d40-a1b1-80ba4e22ffa5")
 	)
 	(hierarchical_label "I2C_SCL"
-		(shape bidirectional)
+		(shape input)
 		(at 22.86 27.94 0)
 		(effects
 			(font

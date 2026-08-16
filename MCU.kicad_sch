@@ -5,4 +5,202 @@
 	(uuid "a9c6ba71-5267-4ada-ad1f-0cfb7de2aec3")
 	(paper "A4")
 	(lib_symbols)
+	(hierarchical_label "ETH_MISO"
+		(shape input)
+		(at 40.64 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "185308cc-2778-4631-98e9-8f1fb9273aca")
+	)
+	(hierarchical_label "DIGITAL_2"
+		(shape input)
+		(at 30.48 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3240412d-fb7e-42ac-b599-82a958711e75")
+	)
+	(hierarchical_label "ETH_MOSI"
+		(shape output)
+		(at 40.64 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3560b94b-dc39-44df-b79a-c12798cbb854")
+	)
+	(hierarchical_label "SIREN_GPIO"
+		(shape output)
+		(at 29.21 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "39e2e485-3f55-4276-a937-6b395445871b")
+	)
+	(hierarchical_label "I2C_SDA"
+		(shape bidirectional)
+		(at 30.48 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4e83fd4c-205b-48a3-be0d-074fbbe4d07f")
+	)
+	(hierarchical_label "ETH_SCLK"
+		(shape output)
+		(at 40.64 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "68ce3d15-7180-4b63-adf8-e9143ce2e7e6")
+	)
+	(hierarchical_label "MCP_INT_1"
+		(shape input)
+		(at 29.21 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6efcdd21-68c7-4fe8-955a-2a9e5097b8eb")
+	)
+	(hierarchical_label "MCP_INT_2"
+		(shape input)
+		(at 29.21 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8b775aa8-e88f-4f9c-a6ce-7ba10f65a1f2")
+	)
+	(hierarchical_label "ALERT_4"
+		(shape input)
+		(at 30.48 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9862e300-0070-4f57-b874-0365ebca4998")
+	)
+	(hierarchical_label "ALERT_1"
+		(shape input)
+		(at 30.48 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aad87ec0-0031-44c7-a39f-d93229df2b01")
+	)
+	(hierarchical_label "ALERT_3"
+		(shape input)
+		(at 30.48 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "af568055-8cff-4a09-a1d3-d8fb3e843425")
+	)
+	(hierarchical_label "ETH_INIT"
+		(shape output)
+		(at 40.64 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c8d9d72a-9a25-4214-85bb-13dc358def77")
+	)
+	(hierarchical_label "DIGITAL_3"
+		(shape input)
+		(at 30.48 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cbffd815-e53f-4010-b3df-93de6bf7d14f")
+	)
+	(hierarchical_label "DIGITAL_4"
+		(shape input)
+		(at 30.48 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e31bb78f-d495-4021-a08e-69b28496938c")
+	)
+	(hierarchical_label "DIGITAL_1"
+		(shape input)
+		(at 30.48 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e5a44739-418f-4901-8667-21f4a68237c8")
+	)
+	(hierarchical_label "I2C_SCL"
+		(shape output)
+		(at 30.48 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e7412fc3-a496-4ddb-88d9-032c77cd7ffb")
+	)
+	(hierarchical_label "ETH_CS"
+		(shape output)
+		(at 40.64 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e99917a1-1ca5-41fa-8e24-f58bc65578a8")
+	)
+	(hierarchical_label "ALERT_2"
+		(shape input)
+		(at 30.48 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ee0d7fb5-8a9e-4a90-8c76-eac17d9a7697")
+	)
 )

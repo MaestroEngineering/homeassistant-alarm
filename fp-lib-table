@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "IG-ESP") (type "KiCad") (uri "/home/adagio/Documents/DEV/git/kicad-lib/IG-ESP.pretty") (options "") (descr ""))
+	(lib (name "IG-cap") (type "KiCad") (uri "/home/adagio/Documents/DEV/git/kicad-lib/IG-cap.pretty") (options "") (descr ""))
+)
