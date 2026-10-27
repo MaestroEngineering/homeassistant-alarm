@@ -3503,8 +3503,8 @@
 		)
 		(uuid "25615359-16c6-496f-b230-74de64beb2f3")
 	)
-	(hierarchical_label "ETH_INIT"
-		(shape input)
+	(hierarchical_label "ETH_INT"
+		(shape output)
 		(at 93.98 90.17 180)
 		(effects
 			(font

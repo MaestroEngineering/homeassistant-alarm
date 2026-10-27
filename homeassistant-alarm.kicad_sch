@@ -3973,6 +3973,16 @@
 	)
 	(wire
 		(pts
+			(xy 199.39 160.02) (xy 194.31 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24ab7b4f-3e29-40b2-b748-18b71775a951")
+	)
+	(wire
+		(pts
 			(xy 257.81 90.17) (xy 259.08 90.17)
 		)
 		(stroke
@@ -4000,6 +4010,16 @@
 			(type default)
 		)
 		(uuid "281753b9-3738-46bf-b68a-bd3b3092f1ab")
+	)
+	(wire
+		(pts
+			(xy 199.39 147.32) (xy 194.31 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28a695c4-0f6d-42e7-b2f6-063ec7876b30")
 	)
 	(wire
 		(pts
@@ -4410,6 +4430,16 @@
 			(type default)
 		)
 		(uuid "556121cb-f667-41fa-a76d-18e4df9888fd")
+	)
+	(wire
+		(pts
+			(xy 199.39 144.78) (xy 194.31 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "561fd236-53ad-4cbf-8b23-45ff8c580dfb")
 	)
 	(wire
 		(pts
@@ -4853,6 +4883,16 @@
 	)
 	(wire
 		(pts
+			(xy 199.39 154.94) (xy 194.31 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e318b6a-1eef-4364-800e-ef0de80ad89a")
+	)
+	(wire
+		(pts
 			(xy 274.32 17.78) (xy 275.59 17.78)
 		)
 		(stroke
@@ -5153,6 +5193,16 @@
 	)
 	(wire
 		(pts
+			(xy 199.39 152.4) (xy 194.31 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4be66c2-f38d-4c3d-850f-e0b43236af02")
+	)
+	(wire
+		(pts
 			(xy 271.78 34.29) (xy 273.05 34.29)
 		)
 		(stroke
@@ -5263,6 +5313,16 @@
 	)
 	(wire
 		(pts
+			(xy 158.75 64.77) (xy 163.83 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d21051d9-758c-4e71-8a9b-937db845f05d")
+	)
+	(wire
+		(pts
 			(xy 238.76 62.23) (xy 238.76 97.79)
 		)
 		(stroke
@@ -5290,6 +5350,16 @@
 			(type default)
 		)
 		(uuid "d553e2e1-22cf-40a6-9ad0-92797493293b")
+	)
+	(wire
+		(pts
+			(xy 199.39 157.48) (xy 194.31 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5e4b881-27ad-475e-b91a-735c2fe4b458")
 	)
 	(wire
 		(pts
@@ -5633,6 +5703,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 85.09) (xy 125.73 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7af6adf-ea8b-4805-87a1-32edc0683173")
+	)
+	(wire
+		(pts
 			(xy 226.06 144.78) (xy 273.05 144.78)
 		)
 		(stroke
@@ -5660,6 +5740,136 @@
 			(type default)
 		)
 		(uuid "ffad44db-946a-4606-89bf-dca0e0d48fa7")
+	)
+	(wire
+		(pts
+			(xy 158.75 67.31) (xy 163.83 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffcfb7ea-7182-44d0-b491-f3a0b132ea26")
+	)
+	(label "DIGITAL_3"
+		(at 226.06 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0975de3c-e5bb-411d-8cd3-fb1c0b5f0e72")
+	)
+	(label "DIGITAL_3"
+		(at 194.31 157.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0fcaf570-b964-4b2f-9e3c-f97e55e7a62a")
+	)
+	(label "BUZZER_GPIO"
+		(at 163.83 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1aeed93c-f548-4c08-be5f-827e4fbe1db1")
+	)
+	(label "BUZZER_GPIO"
+		(at 194.31 144.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "31f4e179-4237-45a0-ba39-227c0442bcab")
+	)
+	(label "LED_GPIO"
+		(at 163.83 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4906e1e6-4ed7-4b18-a534-56f7b2b1cf35")
+	)
+	(label "DIGITAL_1"
+		(at 226.06 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "62613519-bd71-48f9-98c1-268b8a84e09a")
+	)
+	(label "LED_GPIO"
+		(at 194.31 147.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8884103f-946f-4cad-8119-2d10cd99785a")
+	)
+	(label "DIGITAL_4"
+		(at 226.06 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "88e4c5cd-b9f0-4e43-9dc7-537ec2b767c4")
+	)
+	(label "DIGITAL_2"
+		(at 226.06 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bba5cb45-0311-4d5d-872b-61221370817d")
+	)
+	(label "DIGITAL_2"
+		(at 194.31 154.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cb4e8af9-b024-45cd-a6ef-a45cb8d90fc8")
+	)
+	(label "DIGITAL_1"
+		(at 194.31 152.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d1ebc967-ed30-483a-b371-6fe2296d918e")
+	)
+	(label "DIGITAL_4"
+		(at 194.31 160.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f5239502-cf3b-40a1-a4fd-1bfd522554c9")
 	)
 	(symbol
 		(lib_id "Connector:RJ45_Abracon_ARJP11A-MASA-B-A-EMU2")
@@ -8322,46 +8532,6 @@
 				(justify left top)
 			)
 		)
-		(pin "DIGITAL_3" input
-			(at 158.75 31.75 0)
-			(uuid "4dc2563e-d782-4ef6-98e9-594ad6805c50")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "ALERT_1" input
-			(at 158.75 38.1 0)
-			(uuid "f84ab343-a362-4be1-855d-2efad6ac3a9a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "ALERT_3" input
-			(at 158.75 43.18 0)
-			(uuid "0ef8474b-012b-4aed-9402-5f1d65a281a1")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DIGITAL_4" input
-			(at 158.75 34.29 0)
-			(uuid "6259b716-a7b6-4295-8061-e99be488846d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "I2C_SCL" output
 			(at 158.75 50.8 0)
 			(uuid "c47356e8-a025-4451-b94c-6e46256890fb")
@@ -8372,49 +8542,9 @@
 				(justify right)
 			)
 		)
-		(pin "ALERT_4" input
-			(at 158.75 45.72 0)
-			(uuid "8287fd02-e944-47f2-a389-337a6456b8da")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "ALERT_2" input
-			(at 158.75 40.64 0)
-			(uuid "2017df5d-0477-4566-91fb-0219f62725f2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DIGITAL_1" input
-			(at 158.75 26.67 0)
-			(uuid "a32dd797-0de5-4265-90ec-fb1be6598a9b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "I2C_SDA" bidirectional
 			(at 158.75 53.34 0)
 			(uuid "81fda871-4e65-4bba-94cc-c555f3c59210")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DIGITAL_2" input
-			(at 158.75 29.21 0)
-			(uuid "58891c29-d6cf-4f00-8f22-bef0bc83d9ba")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8452,7 +8582,7 @@
 				(justify right)
 			)
 		)
-		(pin "ETH_INIT" output
+		(pin "ETH_INT" input
 			(at 125.73 80.01 180)
 			(uuid "04cd7ee6-1ab7-4015-b215-a3095d62fe58")
 			(effects
@@ -8500,6 +8630,36 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "ETH_RST" output
+			(at 125.73 85.09 180)
+			(uuid "1ecbb0b5-f63a-4579-8ca8-ce202b87cac0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BUZZER_GPIO" output
+			(at 158.75 64.77 0)
+			(uuid "ce33dcf5-d9da-4b97-9c80-b8edf77fff94")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_GPIO" output
+			(at 158.75 67.31 0)
+			(uuid "12002869-6ebb-4a74-89aa-c1287d3a0640")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -8659,7 +8819,7 @@
 				(justify right)
 			)
 		)
-		(pin "ETH_INIT" input
+		(pin "ETH_INT" output
 			(at 86.36 80.01 0)
 			(uuid "d244586a-4682-4352-a40c-7cc63d942920")
 			(effects
@@ -8699,6 +8859,16 @@
 				(justify right)
 			)
 		)
+		(pin "ETH_RST" input
+			(at 86.36 85.09 0)
+			(uuid "46f95a54-7e6c-4218-9426-066eecb36b95")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "homeassistant-alarm"
 				(path "/442eed06-3602-489a-801f-fb8d73a36f5d"
@@ -8709,7 +8879,7 @@
 	)
 	(sheet
 		(at 199.39 128.27)
-		(size 26.67 29.21)
+		(size 26.67 39.37)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -8736,7 +8906,7 @@
 			)
 		)
 		(property "Sheetfile" "OUTPUTS.kicad_sch"
-			(at 199.39 158.0646 0)
+			(at 199.39 168.2246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8786,99 +8956,69 @@
 				(justify left)
 			)
 		)
-		(pin "OUT1" output
-			(at 226.06 129.54 0)
-			(uuid "3962d709-c814-48e3-9404-7a69735eaa84")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "OUT2" output
-			(at 226.06 132.08 0)
-			(uuid "76fadbbc-c189-4920-ae07-1f671e51bd92")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "OUT3" output
-			(at 226.06 134.62 0)
-			(uuid "273c5ef9-924b-4f90-a377-1e2f394e6829")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "OUT4" output
-			(at 226.06 137.16 0)
-			(uuid "143fd71b-7f60-451a-99fd-426e0e095bb6")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "OUT5" output
-			(at 226.06 139.7 0)
-			(uuid "362735fa-d554-49c4-a5a4-8a8a550b61fe")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "OUT6" output
-			(at 226.06 142.24 0)
-			(uuid "11646617-974b-46e2-b338-4883da1b2f54")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "OUT7" output
-			(at 226.06 144.78 0)
-			(uuid "d324ed44-4499-4b1a-bcf6-fc79ae50db57")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "OUT8_LED" output
-			(at 226.06 147.32 0)
-			(uuid "d456e1dd-b9fa-4ce4-a7f2-1a14a756f975")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "OUT9_SIREN" output
-			(at 226.06 149.86 0)
-			(uuid "47018c94-c77c-422a-b260-7cbccb107266")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "SIREN_GPIO" input
 			(at 199.39 142.24 180)
 			(uuid "079873f6-7b9c-4f19-bbed-cc1623e386d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BUZZER_GPIO" input
+			(at 199.39 144.78 180)
+			(uuid "460473ee-c79e-4f20-8c08-8d83b3f93b77")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED_GPIO" input
+			(at 199.39 147.32 180)
+			(uuid "2435c5c4-1ec4-4141-ba0f-9d01e5e17aa1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DIGITAL_1" input
+			(at 199.39 152.4 180)
+			(uuid "2458a7f4-7b74-4ce4-bfe4-e616a1fe99b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DIGITAL_2" input
+			(at 199.39 154.94 180)
+			(uuid "16aa1de7-ac8c-46c2-a1fb-98851334c77e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DIGITAL_3" input
+			(at 199.39 157.48 180)
+			(uuid "76701703-a014-48b5-9b85-946d575b756b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DIGITAL_4" input
+			(at 199.39 160.02 180)
+			(uuid "5b8d6577-1a09-43e8-9a24-92b5b2cd0a56")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9013,7 +9153,7 @@
 	)
 	(sheet
 		(at 196.85 22.86)
-		(size 29.21 55.88)
+		(size 29.21 44.45)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -9040,7 +9180,7 @@
 			)
 		)
 		(property "Sheetfile" "ZONES.kicad_sch"
-			(at 196.85 79.3246 0)
+			(at 196.85 67.8946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9050,127 +9190,7 @@
 				(justify left top)
 			)
 		)
-		(pin "ALERT_1" output
-			(at 196.85 38.1 180)
-			(uuid "ea99210f-da53-4463-837f-8ff499b7a9a6")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "ALERT_2" output
-			(at 196.85 40.64 180)
-			(uuid "5ebce829-74d5-46db-88c9-d1dd5e64a41f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "ALERT_3" output
-			(at 196.85 43.18 180)
-			(uuid "2d586247-da16-4ce9-825c-9352654afbd3")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "ALERT_4" output
-			(at 196.85 45.72 180)
-			(uuid "116cd1b9-b472-4422-9c94-3178b3946312")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DIGITAL_1" output
-			(at 196.85 26.67 180)
-			(uuid "11a5e633-8597-4e75-84cd-8e2f1f7167a5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DIGITAL_2" output
-			(at 196.85 29.21 180)
-			(uuid "86421f8f-f386-4f79-b516-491cd28ce85c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DIGITAL_3" output
-			(at 196.85 31.75 180)
-			(uuid "a84fd0ac-dcef-4984-990d-7cf2851fee80")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DIGITAL_4" output
-			(at 196.85 34.29 180)
-			(uuid "b629c1c7-a36d-4f88-aba7-fe75463aacda")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "DIGITAL_IN_1" input
-			(at 226.06 68.58 0)
-			(uuid "425ae92d-59a9-4a4b-bc13-fd84a6576347")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DIGITAL_IN_2" input
-			(at 226.06 71.12 0)
-			(uuid "3d9adc74-e282-4172-9c85-c15d8636acea")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DIGITAL_IN_3" input
-			(at 226.06 73.66 0)
-			(uuid "173887da-1628-4a5a-8540-7815a1c39a53")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "DIGITAL_IN_4" input
-			(at 226.06 76.2 0)
-			(uuid "470c46d5-ad02-405e-9df0-f1f9a5ad28d5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "I2C_SCL" input
+		(pin "I2C_SCL" bidirectional
 			(at 196.85 50.8 180)
 			(uuid "c70aa806-d1f3-4c3e-a344-0766142cdeb8")
 			(effects
